@@ -1,0 +1,11 @@
+{
+  "mode": "train",
+  "model": "LightGBMLog1P",
+  "setting": "compare",
+  "val_mse": 465.08253663718716,
+  "val_rmse": 21.565772340382043,
+  "val_mae": 7.431409044956639,
+  "val_r2": 0.8427171565428548,
+  "sigma": 21.479071062492967,
+  "checkpoint_model": "checkpoints\\compare\\model.json"
+}

@@ -1,0 +1,7 @@
+{
+  "mode": "train",
+  "model": "XGBLog1P",
+  "setting": "default",
+  "val_mse": 455.19873357005787,
+  "sigma": 21.195974804142686
+}

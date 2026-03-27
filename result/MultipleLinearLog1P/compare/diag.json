@@ -1,0 +1,18 @@
+{
+  "model_name": "MultipleLinear",
+  "fit_intercept": true,
+  "val_mse": 308.6430477399384,
+  "val_rmse": 17.56823974506093,
+  "val_mae": 7.696622150855055,
+  "val_r2": 0.8956222770417921,
+  "sigma": 17.329687572107247,
+  "val_fraction": 0.2,
+  "model": "MultipleLinearLog1P",
+  "setting": "compare",
+  "train_plot": "result\\MultipleLinearLog1P\\compare\\train_val_diagnostics.png",
+  "report_plots": {
+    "correlation_heatmap": "result\\MultipleLinearLog1P\\compare\\report_correlation_heatmap.png",
+    "actual_vs_predicted": "result\\MultipleLinearLog1P\\compare\\report_actual_vs_predicted.png",
+    "residual_hist_qq": "result\\MultipleLinearLog1P\\compare\\report_residual_hist_qq.png"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mode": "predict",
+  "model": "ElasticNetLog1P",
+  "setting": "compare",
+  "submission": "D:\\vsfile\\python\\modellinganalytics\\Project\\group04.csv",
+  "model_result_csv": "result\\ElasticNetLog1P\\compare\\model_result_group04.csv",
+  "predict_plot": "result\\ElasticNetLog1P\\compare\\predict_distribution.png",
+  "val_mse": 364.42292109961465,
+  "val_rmse": 19.089864355191597,
+  "val_mae": 8.108597498883869,
+  "val_r2": 0.8767584918024565,
+  "sigma": 18.847114000051377
+}

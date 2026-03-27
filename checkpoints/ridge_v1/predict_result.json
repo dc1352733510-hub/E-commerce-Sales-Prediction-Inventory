@@ -1,0 +1,8 @@
+{
+  "mode": "predict",
+  "model": "RidgeLog1P",
+  "setting": "ridge_v1",
+  "submission": "D:\\vsfile\\python\\modellinganalytics\\Project\\group01.csv",
+  "model_result_csv": "checkpoints\\ridge_v1\\model_result_group01.csv",
+  "predict_plot": "checkpoints\\ridge_v1\\predict_distribution.png"
+}

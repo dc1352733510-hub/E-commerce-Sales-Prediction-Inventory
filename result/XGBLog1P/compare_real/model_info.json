@@ -1,0 +1,6 @@
+{
+  "model": "XGBLog1P",
+  "setting": "compare_real",
+  "group_id": "04",
+  "checkpoints_dir": "checkpoints\\compare_real"
+}

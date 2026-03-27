@@ -1,0 +1,13 @@
+{
+  "mode": "predict",
+  "model": "XGBLog1P",
+  "setting": "compare",
+  "submission": "D:\\vsfile\\python\\modellinganalytics\\Project\\group04.csv",
+  "model_result_csv": "result\\XGBLog1P\\compare\\model_result_group04.csv",
+  "predict_plot": "result\\XGBLog1P\\compare\\predict_distribution.png",
+  "val_mse": 455.19873357005787,
+  "val_rmse": 21.33538688587713,
+  "val_mae": 7.7188920389878355,
+  "val_r2": 0.8460596872295774,
+  "sigma": 21.195974804142686
+}

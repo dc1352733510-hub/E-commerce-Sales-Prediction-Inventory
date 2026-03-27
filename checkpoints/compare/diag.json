@@ -1,0 +1,17 @@
+{
+  "model_name": "LightGBM",
+  "val_mse": 465.08253663718716,
+  "val_rmse": 21.565772340382043,
+  "val_mae": 7.431409044956639,
+  "val_r2": 0.8427171565428548,
+  "sigma": 21.479071062492967,
+  "val_fraction": 0.2,
+  "model": "LightGBMLog1P",
+  "setting": "compare",
+  "train_plot": "result\\LightGBMLog1P\\compare\\train_val_diagnostics.png",
+  "report_plots": {
+    "correlation_heatmap": "result\\LightGBMLog1P\\compare\\report_correlation_heatmap.png",
+    "actual_vs_predicted": "result\\LightGBMLog1P\\compare\\report_actual_vs_predicted.png",
+    "residual_hist_qq": "result\\LightGBMLog1P\\compare\\report_residual_hist_qq.png"
+  }
+}

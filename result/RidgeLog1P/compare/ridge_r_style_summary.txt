@@ -1,0 +1,55 @@
+Call:
+ridge_log1p(formula = log1p(sales) ~ ., data = Data-train, split = last_20pct_holdout)
+
+Model summary:
+  Best alpha: 0.0100
+  Validation MSE : 310.659622
+  Validation RMSE: 17.625539
+  Validation MAE : 7.711920
+  Validation R-squared: 0.894940
+
+Tuning table (alpha path):
+ alpha    val_mse  val_rmse   val_mae   val_r2  is_best
+  0.01 310.659622 17.625539  7.711920 0.894940     True
+  0.10 317.391164 17.815475  7.770093 0.892664    False
+  1.00 341.059352 18.467792  7.971197 0.884660    False
+ 10.00 481.904315 21.952319  8.729599 0.837028    False
+ 50.00 603.031893 24.556708  9.626348 0.796065    False
+100.00 636.131111 25.221640 10.022810 0.784871    False
+
+Coefficients (Top 30 by |Estimate|):
+           feature      coef  abs_coef
+ cat__productID_43  2.221504  2.221504
+   cat__brandID_24  2.221504  2.221504
+  num__price_ratio -2.060548  2.060548
+ cat__productID_81 -1.663263  1.663263
+ cat__productID_82  0.826221  0.826221
+    num__log_click  0.815357  0.815357
+ cat__productID_86 -0.676121  0.676121
+ cat__productID_75  0.632610  0.632610
+   cat__brandID_11  0.632610  0.632610
+  cat__productID_2  0.605567  0.605567
+   cat__brandID_39  0.518692  0.518692
+ cat__productID_66  0.505894  0.505894
+    cat__brandID_6 -0.481752  0.481752
+ cat__productID_46 -0.480229  0.480229
+  cat__productID_3 -0.465515  0.465515
+  cat__productID_5 -0.463329  0.463329
+    cat__brandID_1 -0.463329  0.463329
+   cat__brandID_30  0.460843  0.460843
+   cat__brandID_28 -0.460552  0.460552
+  cat__productID_0 -0.459670  0.459670
+   cat__brandID_40 -0.459670  0.459670
+ cat__productID_27 -0.450988  0.450988
+ cat__productID_64  0.447329  0.447329
+   cat__brandID_32  0.447329  0.447329
+cat__attribute3_35 -0.415944  0.415944
+ cat__productID_93  0.407738  0.407738
+ cat__productID_99 -0.403876  0.403876
+ cat__productID_74  0.376491  0.376491
+ cat__productID_52  0.368285  0.368285
+   cat__brandID_33  0.368285  0.368285
+
+Note:
+  Ridge is penalized regression; classical OLS t-stat / p-value table is not directly applicable.
+  Use alpha-path validation metrics + coefficient magnitude for interpretation.

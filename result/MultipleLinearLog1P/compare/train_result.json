@@ -1,0 +1,11 @@
+{
+  "mode": "train",
+  "model": "MultipleLinearLog1P",
+  "setting": "compare",
+  "val_mse": 308.6430477399384,
+  "val_rmse": 17.56823974506093,
+  "val_mae": 7.696622150855055,
+  "val_r2": 0.8956222770417921,
+  "sigma": 17.329687572107247,
+  "checkpoint_model": "checkpoints\\compare\\model.json"
+}

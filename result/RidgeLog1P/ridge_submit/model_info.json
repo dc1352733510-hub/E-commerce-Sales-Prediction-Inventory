@@ -1,0 +1,6 @@
+{
+  "model": "RidgeLog1P",
+  "setting": "ridge_submit",
+  "group_id": "04",
+  "checkpoints_dir": "checkpoints\\ridge_submit"
+}

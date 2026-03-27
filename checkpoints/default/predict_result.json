@@ -1,0 +1,8 @@
+{
+  "mode": "predict",
+  "model": "XGBLog1P",
+  "setting": "default",
+  "submission": "D:\\vsfile\\python\\modellinganalytics\\Project\\group04.csv",
+  "model_result_csv": "checkpoints\\default\\model_result_group04.csv",
+  "predict_plot": null
+}

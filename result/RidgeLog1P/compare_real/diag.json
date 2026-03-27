@@ -1,0 +1,13 @@
+{
+  "model_name": "Ridge",
+  "alpha": 0.01,
+  "val_mse": 310.65962221454737,
+  "val_rmse": 17.625538919832987,
+  "val_mae": 7.711920267993252,
+  "val_r2": 0.8949403065474731,
+  "sigma": 17.38986945672621,
+  "val_fraction": 0.2,
+  "model": "RidgeLog1P",
+  "setting": "compare_real",
+  "train_plot": "result\\RidgeLog1P\\compare_real\\train_val_diagnostics.png"
+}

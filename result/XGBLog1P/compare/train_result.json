@@ -1,0 +1,11 @@
+{
+  "mode": "train",
+  "model": "XGBLog1P",
+  "setting": "compare",
+  "val_mse": 455.19873357005787,
+  "val_rmse": 21.33538688587713,
+  "val_mae": 7.7188920389878355,
+  "val_r2": 0.8460596872295774,
+  "sigma": 21.195974804142686,
+  "checkpoint_model": "checkpoints\\compare\\model.json"
+}

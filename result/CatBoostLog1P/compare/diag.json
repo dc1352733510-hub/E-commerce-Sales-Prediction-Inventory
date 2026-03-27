@@ -1,0 +1,12 @@
+{
+  "model_name": "CatBoost",
+  "val_mse": 396.55134876772826,
+  "val_rmse": 19.91359708258978,
+  "val_mae": 7.395006079279788,
+  "val_r2": 0.8658932150797783,
+  "sigma": 19.815589146019555,
+  "val_fraction": 0.2,
+  "model": "CatBoostLog1P",
+  "setting": "compare_real",
+  "train_plot": "result\\CatBoostLog1P\\compare_real\\train_val_diagnostics.png"
+}

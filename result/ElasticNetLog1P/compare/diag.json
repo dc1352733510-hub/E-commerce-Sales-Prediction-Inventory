@@ -1,0 +1,14 @@
+{
+  "model_name": "ElasticNet",
+  "alpha": 0.001,
+  "l1_ratio": 0.1,
+  "val_mse": 364.42292109961465,
+  "val_rmse": 19.089864355191597,
+  "val_mae": 8.108597498883869,
+  "val_r2": 0.8767584918024565,
+  "sigma": 18.847114000051377,
+  "val_fraction": 0.2,
+  "model": "ElasticNetLog1P",
+  "setting": "compare",
+  "train_plot": "result\\ElasticNetLog1P\\compare\\train_val_diagnostics.png"
+}

@@ -1,0 +1,13 @@
+{
+  "mode": "predict",
+  "model": "CatBoostLog1P",
+  "setting": "compare_real",
+  "submission": "D:\\vsfile\\python\\modellinganalytics\\Project\\group04.csv",
+  "model_result_csv": "result\\CatBoostLog1P\\compare_real\\model_result_group04.csv",
+  "predict_plot": "result\\CatBoostLog1P\\compare_real\\predict_distribution.png",
+  "val_mse": 396.55134876772826,
+  "val_rmse": 19.91359708258978,
+  "val_mae": 7.395006079279788,
+  "val_r2": 0.8658932150797783,
+  "sigma": 19.815589146019555
+}
